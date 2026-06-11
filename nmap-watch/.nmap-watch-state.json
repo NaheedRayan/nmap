@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-06-11T18:16:26.844581+00:00",
+  "hosts": {
+    "127.0.0.1": {
+      "state": "up",
+      "hostname": "localhost",
+      "ports": {
+        "5000/tcp": {
+          "state": "open",
+          "service": "upnp",
+          "version": ""
+        }
+      }
+    }
+  }
+}
