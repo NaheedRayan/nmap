@@ -1,13 +1,68 @@
 {
-  "timestamp": "2026-06-11T18:16:26.844581+00:00",
+  "timestamp": "2026-06-11T18:23:42.313082+00:00",
   "hosts": {
     "127.0.0.1": {
       "state": "up",
       "hostname": "localhost",
       "ports": {
+        "4222/tcp": {
+          "state": "open",
+          "service": "vrml-multi-use",
+          "version": ""
+        },
         "5000/tcp": {
           "state": "open",
           "service": "upnp",
+          "version": ""
+        },
+        "6379/tcp": {
+          "state": "open",
+          "service": "redis",
+          "version": ""
+        },
+        "7000/tcp": {
+          "state": "open",
+          "service": "afs3-fileserver",
+          "version": ""
+        },
+        "8828/tcp": {
+          "state": "open",
+          "service": "",
+          "version": ""
+        },
+        "27495/tcp": {
+          "state": "open",
+          "service": "",
+          "version": ""
+        },
+        "34077/tcp": {
+          "state": "open",
+          "service": "",
+          "version": ""
+        },
+        "53458/tcp": {
+          "state": "open",
+          "service": "",
+          "version": ""
+        },
+        "63988/tcp": {
+          "state": "open",
+          "service": "",
+          "version": ""
+        },
+        "64711/tcp": {
+          "state": "open",
+          "service": "",
+          "version": ""
+        },
+        "64712/tcp": {
+          "state": "open",
+          "service": "",
+          "version": ""
+        },
+        "64720/tcp": {
+          "state": "open",
+          "service": "",
           "version": ""
         }
       }

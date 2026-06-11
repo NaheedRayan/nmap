@@ -9,10 +9,13 @@ SCAN_FLAGS = {
     "full":    ["-p-"],
 }
 
+# -Pn: skip host-discovery ping so firewalled/external hosts aren't skipped
+BASE_FLAGS = ["-Pn"]
+
 
 def scan(target: str, scan_type: str = "default") -> dict:
     flags = SCAN_FLAGS.get(scan_type, [])
-    cmd = ["nmap", "-oX", "-"] + flags + [target]
+    cmd = ["nmap", "-oX", "-"] + BASE_FLAGS + flags + [target]
     result = subprocess.run(cmd, capture_output=True, text=True)
     if result.returncode != 0:
         raise RuntimeError(f"nmap failed: {result.stderr.strip()}")
